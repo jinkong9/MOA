@@ -30,9 +30,9 @@ MOA는 현실 사무실의 **좌석과 업무 상태를 디지털 공간에 반�
         ↘ 파일·대화·MOAI를 통한 업무 맥락 탐색
 ```
 
-![MOA 디지털 오피스 UI 콘셉트](assets/moa-ui-concept.png)
+![MOA 오피스맵 화면](assets/screens/office.webp)
 
-> 위 이미지는 원본 프로젝트의 **UI 콘셉트 시안**입니다. 실제 구현 화면과 다를 수 있습니다.
+> 프로젝트 포트폴리오에 수록된 서비스 화면입니다.
 
 ## 💡 기획 배경
 
@@ -70,31 +70,43 @@ MOA는 현실 사무실의 **좌석과 업무 상태를 디지털 공간에 반�
 
 ## ✨ 주요 기능
 
-> 기능 설명에는 프로젝트의 서비스 설계와 구현 흐름이 함께 포함됩니다. 아래 시안은 실제 동작 화면을 대체해 보여주기 위한 이미지입니다.
+> 프로젝트 포트폴리오에 수록된 서비스 화면입니다. 기능 설명에는 서비스 설계와 구현 흐름이 함께 포함됩니다.
 
 ### 🏢 오피스맵
 
 > 팀별 공간과 좌석을 통해 구성원을 찾고 프로필과 업무 상태를 확인하는 흐름입니다.
 
+<table><tr><th>오피스맵</th></tr><tr><td align="center"><img src="assets/screens/office.webp" width="800" /></td></tr></table>
+
 ### 🗓️ 일정과 마이룸
 
 > 팀·회사 일정과 내가 참석하는 일정을 살펴보고, 개인 TODO를 관리하는 공간입니다.
+
+<table><tr><th>월간 일정</th><th>주간 일정</th></tr><tr><td><img src="assets/screens/calendar-month.webp" width="396" /></td><td><img src="assets/screens/calendar-week.webp" width="396" /></td></tr></table>
 
 ### 🚪 회의실 예약
 
 > 회의실의 위치, 수용 인원과 예약 가능 여부를 확인하고 참석자와 함께 회의를 예약합니다. 예약과 연결된 일정도 함께 관리합니다.
 
+<table><tr><th>회의실 목록과 예약</th></tr><tr><td align="center"><img src="assets/screens/meeting-rooms.webp" width="800" /></td></tr></table>
+
 ### 🎙️ 회의 기록과 AI 요약
 
 > 회의 녹음을 전사하고 논의, 결정 사항과 할 일을 정리합니다. 요약 항목과 근거가 되는 발언 구간을 연결해 원래 맥락을 다시 찾아볼 수 있도록 구성했습니다.
+
+<table><tr><th>회의록과 AI 요약</th></tr><tr><td align="center"><img src="assets/screens/meeting-notes.webp" width="800" /></td></tr></table>
 
 ### 📁 파일과 업무 비서 MOAI
 
 > 팀과 공유 파일함에서 업무 자료를 찾고, AI 비서가 권한 범위 안의 자료와 업무 정보를 활용할 수 있도록 설계했습니다.
 
+<table><tr><th>파일함</th><th>AI 업무 비서 MOAI</th></tr><tr><td><img src="assets/screens/files.webp" width="396" /></td><td><img src="assets/screens/moai.webp" width="396" /></td></tr></table>
+
 ### 💬 채팅과 알림
 
 > 구성원 간 대화와 업무 흐름에 필요한 알림을 다른 팀원들의 실시간 기능과 연결합니다.
+
+<table><tr><th>채팅</th></tr><tr><td align="center"><img src="assets/screens/chat.webp" width="800" /></td></tr></table>
 
 ## 🛠 기술 스택
 
